@@ -1,7 +1,4 @@
 <!-- GitHub Profile -->
-👋 I'm a fullstuck developer, I work on a ton of random projects in my free time.
-
-<br>
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&height=100&text=Heal+The+World{}&animation=scalein&fontSize=32" /></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=py,js,go,rust,svelte,htmx,blood&theme=dark" /></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=docker,git,bash,nodejs,bun,qt,supabase,postgres,mysql,sqlite,wasm&theme=dark" /></p>
@@ -11,8 +8,9 @@
 
 ---
 
-> [!NOTE]
-> **Recent work**:
+👋 I'm a fullstuck developer, I work on a ton of random projects in my free time.
+> [!NOTE] 
+> **Recent project**:
 > * [**alkfoundation**](https://alkfoundation.id): web application for alkamil foundation donation management, scholarship distribution, and organizational financial reporting
 > * [**ourwedding**](https://seimpairiyun.github.io/ourwedding): my wedding simple invitation 
 > * **Saka**: Logbook Presensi & Sak Automation, bad covid project.
