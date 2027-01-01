@@ -6,6 +6,9 @@
 <p align="center"><img src="https://skillicons.dev/icons?i=py,go,rust,js,svelte,htmx,blood&theme=dark" /></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=bash,git,nodejs,bun,docker,selenium,qt,supabase,postgres,mysql,wasm,cf&theme=dark" /></p>
 
+![status](https://nocache.advaith.workers.dev?url=https://img.shields.io/endpoint?url=https://dev.discordprofiles.me/api/badge/status/705310703015165984?simple=true)
+![playing](https://nocache.advaith.workers.dev?url=https://img.shields.io/endpoint?url=https://dev.discordprofiles.me/api/badge/playing/705310703015165984)
+![vscode](https://nocache.advaith.workers.dev?url=https://img.shields.io/endpoint?url=https://dev.discordprofiles.me/api/badge/vscode/705310703015165984)
 ---
 
 > [!NOTE]
