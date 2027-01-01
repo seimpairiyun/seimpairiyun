@@ -13,7 +13,7 @@
 > * [**alkfoundation**](https://alkfoundation.id): internal web application for transparent donation management, scholarship distribution, and organizational financial reporting
 > * [**ourwedding**](https://seimpairiyun.github.io/ourwedding): my wedding simple invitation 
 > * **Saka**: Logbook Presensi & Sak Automation, bad covid project.
-> * **LPSE Downloader**LPSE Downloader from single/bacth link, output csv/excel.
+> * **LPSE Downloader**: single/bacth lpse link, output csv/excel.
 > * **Telebot Bireuen**: internal office bot.
 > * **Talita Web**: Internal penjaminan kualitas data.
 > * [**Bingo**](https://seimpairiyun.thedev.id/bingo): simple bingo static games
