@@ -1,11 +1,10 @@
 <!-- GitHub Profile -->
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&height=100&text=seimpairiyun{}&animation=scaleIn" />
-</p><br>
+👋 I'm a fullstuck developer, I work on a ton of random projects in my free time.
 
-
-<p align="center"><img src="https://skillicons.dev/icons?i=c,python,go,rust,js,svelte,blood&theme=dark" /></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=bash,git,nodejs,bun,docker,selenium,qt,supabase,postgres,mysql,wasm,cf&theme=dark" /></p>
+<br>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&height=100&text=Stack{}&animation=scalein" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=c,py,go,rust,js,svelte,htmx,blood&theme=dark" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=bash,git,nodejs,bun,docker,selenium,qt,supabase,postgres,mysql,wasm,cf,debian&theme=dark" /></p>
 <br>
 
 > [!NOTE]
