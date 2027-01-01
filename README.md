@@ -21,8 +21,8 @@
 > * **MPN Lite**: Downloader and updater internal data.
 > * **Sikath API**: authentication api login from internal web.
 > * **Master CLI**: aka MC, downloader and updater internal data.
-> * **Aaman Kedan**: internal web application to easily book and manage official vehicles (KDO) and meeting rooms in real time.
-> * **RDN S1**: internal web application to easily book and manage official RDN.
+> * **Aaman Kedan**: internal web application to easily book and manage official vehicles (KDO) and meeting rooms in real time
+> * **RDN S1**: internal web application to easily book and manage official RDN 🚧
 
 <br>
 
