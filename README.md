@@ -13,19 +13,22 @@
 
 > [!NOTE]
 > **Recent work**:
-> * [**alkfoundation**](https://alkfoundation.id): internal web application for transparent donation management, scholarship distribution, and organizational financial reporting
+> * [**alkfoundation**](https://alkfoundation.id): web application for alkamil foundation donation management, scholarship distribution, and organizational financial reporting
 > * [**ourwedding**](https://seimpairiyun.github.io/ourwedding): my wedding simple invitation 
 > * **Saka**: Logbook Presensi & Sak Automation, bad covid project.
 > * **LPSE Downloader**: single/bacth lpse link, output csv/excel.
-> * **Telebot Bireuen**: internal office bot.
+> * **Telebot 104**: office bot at Bireuen.
 > * **Talita Web**: Internal penjaminan kualitas data.
 > * [**Bingo**](https://seimpairiyun.thedev.id/bingo): simple bingo static games
 > * [**Depelhee bot**](http://t.me/depelhee_bot) Kinerja Penerimaan Realtime.
-> * **MPN Lite**: Downloader and updater internal data.
+> * **MPN Lite**: Desktop application using Qt, a downloader and updater internal data.
 > * **Sikath API**: authentication api login from internal web.
 > * **Master CLI**: aka MC, downloader and updater internal data.
-> * **Aaman Kedan**: internal web application to easily book and manage official vehicles (KDO) and meeting rooms in real time
-> * **RDN S1**: internal web application to easily book and manage official RDN 🚧
+> * **Aman Kedan**: web application to easily book and manage official vehicles (KDO) and meeting rooms in real time
+> * **Dawet RT**: web application to building and facility inspection dashboard 
+> * **RDN S1**: web application to easily book and manage official RDN 🚧
+>
+> [.˖ more ˚.⋆](https://github.com/seimpairiyun?tab=repositories&q=&type=source&language=&sort=stargazers)
 
 <br>
 
