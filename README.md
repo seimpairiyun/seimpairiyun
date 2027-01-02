@@ -71,6 +71,6 @@ KeyID: 0000
 </details>
 
 <p align=center> 
-<img width=20% src="https://github-stats-extended.vercel.app/api/top-langs?username=seimpairiyun&theme=buefy" alt="" /> 
+<img width=20% src="https://raw.githubusercontent.com/seimpairiyun/seimpairiyun/contribution/langs.svg" alt="" /> 
 <img width=75% src="https://raw.githubusercontent.com/seimpairiyun/seimpairiyun/contribution/snake.svg" alt="" /> 
 </p>
