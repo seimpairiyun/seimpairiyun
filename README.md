@@ -12,7 +12,6 @@
 > [!NOTE] 
 > **Recent project**:
 > * [**alkfoundation**](https://alkfoundation.id): web application for alkamil foundation donation management, scholarship distribution, and organizational financial reporting
-> * [**ourwedding**](https://seimpairiyun.github.io/ourwedding): my wedding simple invitation 
 > * [**Saka**](https://github.com/seimpairiyun/saka): Logbook Presensi & Sak Automation, bad covid project.
 > * [**LPSE Downloader**](https://github.com/seimpairiyun/LPSE-2E): single/bacth lpse link, output csv/excel.
 > * **Telebot 104**: office bot at Bireuen.
