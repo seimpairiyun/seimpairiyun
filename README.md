@@ -13,16 +13,16 @@
 > **Recent project**:
 > * [**alkfoundation**](https://alkfoundation.id): web application for alkamil foundation donation management, scholarship distribution, and organizational financial reporting
 > * [**ourwedding**](https://seimpairiyun.github.io/ourwedding): my wedding simple invitation 
-> * **Saka**: Logbook Presensi & Sak Automation, bad covid project.
-> * **LPSE Downloader**: single/bacth lpse link, output csv/excel.
+> * [**Saka**](https://github.com/seimpairiyun/saka): Logbook Presensi & Sak Automation, bad covid project.
+> * [**LPSE Downloader**](https://github.com/seimpairiyun/LPSE-2E): single/bacth lpse link, output csv/excel.
 > * **Telebot 104**: office bot at Bireuen.
 > * **Talita Web**: Internal penjaminan kualitas data.
 > * [**Bingo**](https://seimpairiyun.thedev.id/bingo): simple bingo static games
 > * [**Depelhee bot**](http://t.me/depelhee_bot) Kinerja Penerimaan Realtime.
-> * **MPN Lite**: Desktop application using Qt, a downloader and updater internal data.
-> * **Sikath API**: authentication api login from internal web.
-> * **Master CLI**: aka MC, downloader and updater internal data.
-> * **Aman Kedan**: web application to easily book and manage official vehicles (KDO) and meeting rooms in real time
+> * [**MPN Lite**](https://github.com/seimpairiyun/mpn-lite): Desktop application using Qt, a downloader and updater internal data.
+> * [**Sikath API**](https://github.com/seimpairiyun/sikath): authentication api login from internal web.
+> * [**Master CLI**](https://github.com/seimpairiyun/MC): aka MC, downloader and updater internal data.
+> * [**Aman Kedan**](https://github.com/seimpairiyun/amankedan): web application to easily book and manage official vehicles (KDO) and meeting rooms in real time
 > * **Dawet RT**: web application to building and facility inspection dashboard 
 > * **RDN S1**: web application to easily book and manage official RDN 🚧
 >
