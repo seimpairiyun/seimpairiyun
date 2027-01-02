@@ -71,8 +71,6 @@ KeyID: 0000
 </details>
 
 <p align=center> 
-<picture > 
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/seimpairiyun/seimpairiyun/output/github-contribution-grid-snake.svg" /> 
-<img src="https://raw.githubusercontent.com/seimpairiyun/seimpairiyun/output/github-contribution-grid-snake.svg" alt="" /> 
-</picture>
+<img width=20% src="https://github-stats-extended.vercel.app/api/top-langs?username=seimpairiyun&theme=graywhite" alt="" /> 
+<img width=75% src="https://raw.githubusercontent.com/seimpairiyun/seimpairiyun/main/contribution.svg" alt="" /> 
 </p>
