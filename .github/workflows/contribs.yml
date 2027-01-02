@@ -36,7 +36,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&theme=buefy
+          options: username=${{ github.repository_owner }}&theme=buefy
           path: dist/langs.svg
           token: ${{ secrets.LANGS || secrets.GITHUB_TOKEN }}
           fail_on_error: true
