@@ -1,32 +1,47 @@
-name: generate snake animation
+name: Generate SVG
 
 on:
-  # 07:00 WIB
+  # (07:00 WIB)
   schedule:
     - cron: "0 0 * * *"
-
+    
   workflow_dispatch:
-  
+
   push:
     branches:
       - main
 
 jobs:
   generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
 
     steps:
-      - name: Generate contribution graph
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Prepare directory
+        run: mkdir -p dist
+
+      - name: Generate snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg
 
-      - name: Push into contribution
+      - name: Generate languages
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=buefy
+          path: dist/langs.svg
+          token: ${{ secrets.LANGS || secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Push ke branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: contribution
